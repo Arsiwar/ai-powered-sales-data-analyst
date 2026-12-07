@@ -77,16 +77,16 @@ The assistant retrieves the available analytical results from the Data Table bef
 ## Dashboard Preview
 
 ### Sales Dashboard
-![Sales Dashboard](screenshots/sales-dashboard.png)
+![Sales Dashboard](sales-dashboard.png)
 
 ### Data Analysis Workflow
-![Data Analysis Workflow](screenshots/data-analysis-workflow.png)
+![Data Analysis Workflow](data-analysis-workflow.png)
 
 ### Sales Dashboard Workflow
-![Sales Dashboard Workflow](screenshots/sales-dashboard-workflow.png)
+![Sales Dashboard Workflow](sales-dashboard-workflow.png)
 
 ### AI Agent
-![AI Agent](screenshots/ai-sales-agent.png)
+![AI Agent](ai-sales-agent.png)
 
 ## Key Results
 
